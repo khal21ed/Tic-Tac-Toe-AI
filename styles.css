@@ -1,0 +1,20 @@
+body { font-family: sans-serif; }
+
+.cell {
+  width: 90px;
+  height: 90px;
+  border: 2px solid #333;
+  font-size: 3rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.cell:hover:not(.occupied) {
+  background-color: #f0f0f0;
+}
+
+.cell.x { color: blue; }
+.cell.o { color: red; }
