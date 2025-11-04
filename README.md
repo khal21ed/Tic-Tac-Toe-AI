@@ -1,2 +1,2 @@
 # Tic-Tac-Toe-AI
-Just open the index file and start playing
+Just clone the rep, open the index file and start playing
